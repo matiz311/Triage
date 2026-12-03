@@ -31,7 +31,7 @@ Non confondere un disservizio con una richiesta pianificata solo perché cita pa
 
 ## Qualità e sicurezza operative
 
-Test: contratti adapter, fixture anonimizzate, paginazione/delta, dati mancanti, cambi catalogo, DST, pause SLA, concorrenza, retry, testo non attendibile e provenienza delle evidenze. Metriche: precisione instradamento, recall casi urgenti, falsi allarmi, tempo risparmiato, override operatori, costo/latency per ticket. Registrare versione regole e procedure per ogni proposta; nessun body cliente nei log applicativi.
+Test: contratti adapter, fixture sintetiche scritte da zero, paginazione/delta, dati mancanti, cambi catalogo, DST, pause SLA, concorrenza, retry, testo non attendibile e provenienza delle evidenze. Metriche: precisione instradamento, recall casi urgenti, falsi allarmi, tempo risparmiato, override operatori, costo/latency per ticket. Registrare versione regole e procedure per ogni proposta; nessun body cliente nei log applicativi.
 
 La demo non implementa persistenza, parser HTML/EML/PDF, deduplica, autenticazione, calcolo SLA lavorativo o adapter live. Non esporre il server demo su Internet. Allegati futuri: limite dimensione, sandbox, niente macro/esecuzione; ACL applicata prima di estrarre contenuti.
 
