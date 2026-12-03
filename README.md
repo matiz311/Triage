@@ -1,6 +1,6 @@
 # Triage
 
-Assistente locale per il triage del service desk, derivato dall'analisi del portale Helpdesk Advanced. Prima versione **advisory**, sviluppata senza AI e senza dipendenze Python esterne. Non è ancora un connettore al portale né un sistema pronto per produzione.
+Assistente locale per il triage del service desk con un modello di ticket normalizzato. Prima versione **advisory**, sviluppata senza AI e senza dipendenze Python esterne. Non è ancora un connettore al portale né un sistema pronto per produzione.
 
 ## Avvio (Python 3.12)
 
@@ -36,9 +36,9 @@ Vedere `examples/tickets.json`. Campi opzionali: `sla_due_at`, `reactivation_at`
 
 ## Analisi e sviluppo
 
-- [Rilevazione portale e dizionario dati](docs/PORTAL_DISCOVERY.md)
+- [Requisiti generici di integrazione e dizionario dati](docs/PORTAL_DISCOVERY.md)
 - [Architettura, backlog e criteri di accettazione](docs/ARCHITECTURE.md)
 - [Progettazione senza AI](docs/NO_AI_DESIGN.md)
 - [Formato del triage](docs/TRIAGE_FORMAT.md)
 
-Il repository contiene soltanto codice, metadati strutturali e casi sintetici. Non inserirvi esportazioni clienti, indirizzi di gestione, credenziali, cookie o dump HTML.
+Il repository contiene soltanto codice, requisiti generici e casi sintetici. Non inserirvi esportazioni clienti, indirizzi di gestione, credenziali, cookie o dump HTML.
