@@ -1,5 +1,15 @@
 # Progettazione senza AI
 
+## Aggiornamento decisione del proprietario — 20 dicembre 2026
+
+Il proprietario ha cambiato idea: **l'uso di AI è ammesso** per lo sviluppo e l'evoluzione di Triage, perché per gestire problematiche diverse serve AI. Questa decisione supera il precedente vincolo no-AI descritto sotto, che resta come registro storico della prima versione: il codice attuale è stato sviluppato senza AI e al momento non integra LLM, embedding o servizi AI.
+
+Condizioni che restano valide:
+- privacy e locale prima di tutto: niente esportazioni clienti, credenziali, cookie, dump o dati operativi in servizi esterni senza autorizzazione esplicita del proprietario;
+- nessuna dipendenza o servizio a pagamento senza approvazione del proprietario;
+- l'AI assiste e suggerisce, non assegna automaticamente ticket né sostituisce la revisione umana;
+- ogni integrazione AI futura va introdotta con PR dedicata, dichiarando dati esposti, costi e comportamento in assenza del servizio.
+
 ## Vincolo
 
 Il prodotto usa regole deterministiche, procedure curate e dati strutturati. Nessun LLM, embedding, modello locale, API AI o chiave provider. Il motore opera offline. A parità di input, versioni delle regole e istante di valutazione restituisce lo stesso risultato.
