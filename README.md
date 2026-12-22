@@ -42,3 +42,5 @@ Vedere `examples/tickets.json`. Campi opzionali: `sla_due_at`, `reactivation_at`
 - [Formato del triage](docs/TRIAGE_FORMAT.md)
 
 Il repository contiene soltanto codice, requisiti generici e casi sintetici. Non inserirvi esportazioni clienti, indirizzi di gestione, credenziali, cookie o dump HTML.
+
+Agenti AI: prima di iniziare leggete [AGENTS.md](AGENTS.md) e [docs/RISORSE_ESTERNE.md](docs/RISORSE_ESTERNE.md).
